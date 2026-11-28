@@ -14,7 +14,7 @@
 | 一分鐘悅讀 | 每章 8 格漫劇分鏡，共 104 格；每章附約一分鐘旁白 | 各章節頁頂端 |
 | 漫劇版 | 104 格一頁看完 | https://tboydar.github.io/honki-novel/comic.html |
 | Debug 小教室 | 13 堂可查證的實用課＋資料來源 | https://tboydar.github.io/honki-novel/lessons.html |
-| 一萬條世界線 | 4 × 10 元素組合出 10⁴ 條世界線梗概，#0001 為正史 | 首頁 #worldlines |
+| 一萬條世界線 | 4 × 10 元素組合出 10⁴ 條世界線梗概，#0001 為正史 | https://tboydar.github.io/honki-novel/#worldlines |
 | 3D 多重世界 | 5 條世界線、5 個程序化場景，附環境音、音效與旁白 | https://tboydar.github.io/honki-novel/world/ |
 | 插圖 | 14 張原創插圖（主視覺＋13 章） | `docs/images/` |
 | 音檔 | 18 段旁白（13 章分鏡＋5 個 3D 場景） | `docs/audio/` |
