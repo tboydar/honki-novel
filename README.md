@@ -24,6 +24,18 @@
 - 漫劇版：https://tboydar.github.io/honki-novel/comic.html
 - 3D 多重世界：https://tboydar.github.io/honki-novel/world/
 
+## 三種「像真的」讀法
+
+從[第三章的電話](https://github.com/tboydar/honki-novel/blob/cd441bea75349607e297b5db9f4c1b91edeb8c14/novel/chapters/03.md)開始，先別急著判斷真假。試著記下角色在取得證據以前，已經被什麼打動。
+
+| 章節 | 第一個線索 | 可以帶進討論的問題 |
+| --- | --- | --- |
+| [第三章](novel/chapters/03.md) | 一聲熟悉的哭喊 | 哪一刻讓阿嬤開始替來電者補上身分？ |
+| [第五章](novel/chapters/05.md) | 博士自己的臉 | 當自己成了影像裡的人，還能靠誰來作證？ |
+| [第六章](novel/chapters/06.md) | 對手的錄音 | 如果謠言剛好對自己有利，角色願意付出多少代價澄清？ |
+
+想看文字怎麼變成畫面，可以把第三章第一段與[同章分鏡](novel/storyboards/03.json)的第一格並排。先遮住 `caption`，只讀 `scene` 裡的手機、滷肉飯和停在半空的筷子。再補回台詞，看看哪一刻才知道危機跟誰有關。
+
 ## 聲明
 
 - 本作為**架空小說**，所有人物、公司、組織與事件皆為虛構，不影射任何真實人物。
