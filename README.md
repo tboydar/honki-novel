@@ -61,10 +61,10 @@ python3 build_site.py
 本地預覽：
 
 ```sh
-python3 -m http.server --directory docs 8000
+python3 -m http.server --bind 127.0.0.1 --directory docs 8000
 ```
 
-接著開啟 `http://localhost:8000/`。3D 頁面是 ES modules，建議透過本機 HTTP 伺服器預覽，不要直接用 `file://` 開啟。
+接著開啟 `http://127.0.0.1:8000/`。3D 頁面是 ES modules，建議透過本機 HTTP 伺服器預覽，不要直接用 `file://` 開啟。
 
 ## 常見問題
 
